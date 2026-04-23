@@ -1,0 +1,16 @@
+6️⃣ Bank Service
+echo class BankService { > BankService.java
+echo     static class BankAccount { >> BankService.java
+echo         double balance; >> BankService.java
+echo         BankAccount(double b) { balance=b; } >> BankService.java
+echo         void deposit(double a) { balance+=a; } >> BankService.java
+echo         void withdraw(double a) { balance-=a; } >> BankService.java
+echo         double getBalance() { return balance; } >> BankService.java
+echo     } >> BankService.java
+echo     public static void main(String[] args) { >> BankService.java
+echo         BankAccount acc = new BankAccount(6000); >> BankService.java
+echo         acc.deposit(900); >> BankService.java
+echo         acc.withdraw(100); >> BankService.java
+echo         System.out.println("Final Balance = " + acc.getBalance()); >> BankService.java
+echo     } >> BankService.java
+echo } >> BankService.java

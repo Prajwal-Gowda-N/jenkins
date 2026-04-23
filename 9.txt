@@ -1,0 +1,13 @@
+Select Git
+Repository URL:
+https://github.com/YOUR_USERNAME/Github_Bankservice.git
+Branch:  */main
+In Build Triggers:
+Tick "Poll SCM"
+* * * * *
+Tick "GitHub hook trigger for GITScm polling"
+In Build:
+Add build step → Execute Windows batch command
+
+javac BankService.java
+java BankService
